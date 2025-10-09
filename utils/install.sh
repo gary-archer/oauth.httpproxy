@@ -34,7 +34,7 @@ fi
 #
 # Download the zip file
 #
-VERSION='11.1.2'
+VERSION='12.1.2'
 FILENAME="mitmproxy-$VERSION-$PLATFORM-$ARCH.$EXT"
 rm $FILENAME 2>/dev/null
 DOWNLOAD_URL="https://downloads.mitmproxy.org/$VERSION/$FILENAME"
